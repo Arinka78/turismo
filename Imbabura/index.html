@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre los paisajes, cultura, gastronomía y leyendas de los seis cantones de Imbabura, Ecuador.">
+  <title>Imbabura Mágica | Turismo y tradición</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <a class="marca" href="#inicio"><span class="marca-icono">✿</span> Imbabura <em>Mágica</em></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#lugares">Lugares</a>
+      <a href="#cantones">Cantones</a>
+      <a href="#mapa">Mapa</a>
+      <a href="#magia">Su magia</a>
+      <a href="#leyendas">Leyendas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-capa"></div>
+      <div class="hero-contenido">
+        <span class="etiqueta">ECUADOR · PROVINCIA DE LOS LAGOS</span>
+        <h1>Imbabura,<br><i>un destino que enamora</i></h1>
+        <p>Entre montañas, lagunas y pueblos llenos de historia, existe un lugar donde cada paisaje tiene una historia y cada tradición guarda un encanto. Ven a descubrirlo.</p>
+        <a class="boton boton-claro" href="#lugares">Comienza a explorar <span>↗</span></a>
+      </div>
+      <div class="hero-pie"><span>06 cantones</span><span>∞ experiencias</span><span>Naturaleza y cultura</span></div>
+    </section>
+
+    <section class="intro seccion">
+      <div class="intro-sello">♥</div>
+      <p class="sobretitulo">BIENVENIDO A IMBABURA</p>
+      <h2>Hay lugares que se visitan.<br><span>Y lugares que se quedan contigo.</span></h2>
+      <p class="intro-texto">Déjate sorprender por la belleza de la provincia azul. Recorre sus senderos, conoce sus comunidades, prueba sus sabores y descubre las leyendas que han pasado de generación en generación.</p>
+    </section>
+
+    <section class="seccion lugares" id="lugares">
+      <div class="titulo-seccion">
+        <div><p class="sobretitulo">POSTALES DE NUESTRA TIERRA</p><h2>Lugares para <span>enamorarse</span></h2></div>
+        <p>Una pequeña muestra de los rincones que hacen especial a Imbabura.</p>
+      </div>
+      <div class="galeria">
+        <article class="lugar-card lugar-grande">
+          <img src="img/ibarra.webp" alt="Arquitectura y paisaje de Ibarra">
+          <div class="card-sombra"></div><div class="lugar-info"><span>IBARRA</span><h3>Laguna de Yahuarcocha</h3><p>Un paisaje sereno que guarda una memoria ancestral.</p></div>
+        </article>
+        <article class="lugar-card">
+          <img src="img/otavalo.jpg" alt="Artesanías y tejidos de Otavalo">
+          <div class="card-sombra"></div><div class="lugar-info"><span>OTAVALO</span><h3>Cascada de Peguche</h3><p>Naturaleza, espiritualidad y cultura viva.</p></div>
+        </article>
+        <article class="lugar-card">
+          <img src="img/cotacachi.webp" alt="Laguna y montañas de Cotacachi">
+          <div class="card-sombra"></div><div class="lugar-info"><span>COTACACHI</span><h3>Laguna de Cuicocha</h3><p>Un espejo de agua entre montañas volcánicas.</p></div>
+        </article>
+        <article class="lugar-card">
+          <img src="img/urcuqui.webp" alt="Espacio turístico de Urcuquí">
+          <div class="card-sombra"></div><div class="lugar-info"><span>URCUQUÍ</span><h3>Aguas termales de Chachimbiro</h3><p>Un espacio para descansar y renovar energías.</p></div>
+        </article>
+        <article class="lugar-card">
+          <img src="img/pimampiro.jpg" alt="Plaza y paisaje urbano de Pimampiro">
+          <div class="card-sombra"></div><div class="lugar-info"><span>PIMAMPIRO</span><h3>Paisajes de montaña</h3><p>Rutas rurales, cultivos y naturaleza.</p></div>
+        </article>
+      </div>
+      <p class="nota-fotos">Fotografías proporcionadas para este proyecto turístico de Imbabura.</p>
+    </section>
+
+    <section class="seccion cantones" id="cantones">
+      <div class="titulo-seccion">
+        <div><p class="sobretitulo">SEIS TERRITORIOS, UNA SOLA IDENTIDAD</p><h2>Conoce nuestros <span>cantones</span></h2></div>
+        <p>Cada cantón tiene sabores, oficios y paisajes que cuentan una parte de la historia imbabureña.</p>
+      </div>
+      <div class="cantones-grid">
+        <article class="canton"><span class="numero">01</span><h3>Ibarra</h3><img class="canton-foto" src="img/ibarra.webp" alt="Vista de Ibarra"><p>La Ciudad Blanca combina arquitectura tradicional, historia y rincones naturales como Yahuarcocha.</p><div class="dato"><b>Para conocer</b> Yahuarcocha · San Antonio de Ibarra</div><div class="dato"><b>Para llevar</b> Helados de paila, arrope de mora y nogadas.</div></article>
+        <article class="canton"><span class="numero">02</span><h3>Otavalo</h3><img class="canton-foto" src="img/otavalo.jpg" alt="Artesanías de Otavalo"><p>Un encuentro con la cultura kichwa, la música, los paisajes y la tradición artesanal.</p><div class="dato"><b>Para conocer</b> Cascada de Peguche · Lago San Pablo</div><div class="dato"><b>Para llevar</b> Ponchos, tejidos, tapices y prendas artesanales.</div></article>
+        <article class="canton"><span class="numero">03</span><h3>Cotacachi</h3><img class="canton-foto" src="img/cotacachi.webp" alt="Paisaje de Cotacachi"><p>Un territorio de lagunas, montañas y manos artesanas reconocidas por su trabajo en cuero.</p><div class="dato"><b>Para conocer</b> Laguna de Cuicocha · zona de Intag</div><div class="dato"><b>Para llevar</b> Chaquetas, bolsos, cinturones y artículos de cuero.</div></article>
+        <article class="canton"><span class="numero">04</span><h3>Antonio Ante</h3><img class="canton-foto" src="img/antonio-ante.webp" alt="Monumento de Antonio Ante"><p>Atuntaqui conserva una importante tradición textil y una identidad comercial y festiva.</p><div class="dato"><b>Para conocer</b> Atuntaqui · espacios patrimoniales y culturales</div><div class="dato"><b>Para llevar</b> Prendas de vestir, tejidos y productos textiles.</div></article>
+        <article class="canton"><span class="numero">05</span><h3>Pimampiro</h3><img class="canton-foto" src="img/pimampiro.jpg" alt="Plaza de Pimampiro"><p>Un cantón de paisajes rurales, agricultura y comunidades que mantienen vivas sus costumbres.</p><div class="dato"><b>Para conocer</b> Paisajes de montaña · rutas rurales</div><div class="dato"><b>Para llevar</b> Frutas, productos agrícolas y alimentos locales de temporada.</div></article>
+        <article class="canton"><span class="numero">06</span><h3>San Miguel de Urcuquí</h3><img class="canton-foto" src="img/urcuqui.webp" alt="Monumento de Urcuquí"><p>Conocido por sus paisajes, aguas termales y la riqueza agrícola de sus comunidades.</p><div class="dato"><b>Para conocer</b> Chachimbiro · entorno de Yachay</div><div class="dato"><b>Para llevar</b> Café y productos agroalimentarios locales.</div></article>
+      </div>
+    </section>
+
+
+    <!-- SECCIÓN DEL MAPA -->
+
+<section class="maps-widget">
+    <h2>Encuéntranos</h2>
+    <p>Ubicación de nuestra institución</p>
+
+    <div class="maps-container">
+        <iframe
+            src="https://maps.google.com/maps?q=Ibarra,Ecuador&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+
+<style>
+.maps-widget {
+    width: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.maps-widget h2 {
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.maps-widget p {
+    color: #64748b;
+}
+
+.maps-container {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.maps-container iframe {
+    display: block;
+}
+</style>
+
+
+</section>
+
+<!-- ESTILOS -->
+<style>
+.mapa-section {
+    width: 100%;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.mapa-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.mapa-header h2 {
+    margin: 0;
+    color: #1e293b;
+}
+
+.mapa-header p {
+    color: #64748b;
+}
+
+.gps-status {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+#mapa-tiempo-real {
+    width: 100%;
+    height: 450px;
+    border-radius: 12px;
+    z-index: 1;
+}
+
+.mapa-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 20px;
+}
+
+.mapa-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mapa-info strong {
+    color: #64748b;
+}
+
+.mapa-info span {
+    color: #0f172a;
+}
+
+.mapa-info button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+</style>
+
+<!-- LIBRERÍA LEAFLET -->
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- FUNCIONALIDAD -->
+<script>
+const mapa = L.map('mapa-tiempo-real')
+    .setView([0.3517, -78.1223], 14);
+
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap'
+}).addTo(mapa);
+
+let marcador = null;
+let circulo = null;
+
+function centrarMapa() {
+    if (marcador) {
+        mapa.setView(marcador.getLatLng(), 17);
+    }
+}
+
+if (navigator.geolocation) {
+
+    navigator.geolocation.watchPosition(
+        function(posicion) {
+
+            const lat = posicion.coords.latitude;
+            const lng = posicion.coords.longitude;
+            const precision = posicion.coords.accuracy;
+
+            const ubicacion = [lat, lng];
+
+            document.getElementById('latitud').textContent =
+                lat.toFixed(6);
+
+            document.getElementById('longitud').textContent =
+                lng.toFixed(6);
+
+            if (!marcador) {
+                marcador = L.marker(ubicacion)
+                    .addTo(mapa)
+                    .bindPopup('Ubicación actual')
+                    .openPopup();
+
+                circulo = L.circle(ubicacion, {
+                    radius: precision,
+                    color: '#2563eb'
+                }).addTo(mapa);
+
+                mapa.setView(ubicacion, 16);
+
+            } else {
+                marcador.setLatLng(ubicacion);
+                circulo.setLatLng(ubicacion);
+                circulo.setRadius(precision);
+            }
+        },
+
+        function(error) {
+            console.error('Error GPS:', error.message);
+            document.getElementById('latitud').textContent =
+                'GPS no disponible';
+        },
+
+        {
+            enableHighAccuracy: true,
+            maximumAge: 1000,
+            timeout: 10000
+        }
+    );
+}
+</script>
+
+
+ 
+
+    <section class="magia seccion" id="magia">
+      <div class="magia-imagen"><img src="img/foto.avif" alt="Naturaleza de montaña"></div>
+      <div class="magia-texto"><p class="sobretitulo">MÁS QUE UN DESTINO</p><h2>¿Qué hace <span>mágicos</span> a estos lugares?</h2>
+        <p>Su magia vive en el contraste de sus paisajes, en la calidez de su gente y en las tradiciones que siguen latiendo.</p>
+        <ul><li><span>✧</span> La fuerza de sus montañas, lagos y cascadas.</li><li><span>✧</span> La diversidad de sus pueblos y lenguas.</li><li><span>✧</span> El talento de artesanos y productores locales.</li><li><span>✧</span> Los sabores, fiestas, música y relatos ancestrales.</li></ul>
+      </div>
+    </section>
+
+    <section class="leyendas seccion" id="leyendas">
+      <div class="titulo-seccion">
+        <div><p class="sobretitulo">RELATOS QUE VIVEN EN LA MEMORIA</p><h2>Leyendas y <span>misterios</span></h2></div>
+        
+      </div>
+      <article class="leyenda-principal">
+        <div class="leyenda-foto"><img src="img/laguna.webp" alt="Lago andino entre montañas"></div>
+        <div class="leyenda-contenido"><span class="leyenda-tag">LEYENDA · IBARRA</span><h3>Yahuarcocha: el lago de sangre</h3>
+          <p>El nombre Yahuarcocha proviene del kichwa: <b>yahuar</b>, sangre, y <b>cocha</b>, lago o laguna. Una tradición cuenta que sus aguas se tiñeron de rojo después de una cruenta batalla entre los caranquis y los incas. Así, el paisaje quedó unido para siempre a la memoria de aquel enfrentamiento.</p>
+          
+</div>
+
+    </section>
+    <section class="leyendas seccion" id="leyendas">
+      <div class="titulo-seccion">
+        <div><p class="sobretitulo">RELATOS QUE VIVEN EN LA MEMORIA</p><h2>Leyendas y <span>misterios</span></h2></div>
+      </div>
+      <article class="leyenda-principal">
+        <div class="leyenda-foto"><img src="img/volcan.jpg" alt="Lago andino entre montañas"></div>
+        <div class="leyenda-contenido"><span class="leyenda-tag">LEYENDA · IBARRA</span><h3>Taita Imbabura: Los amores de Taita Imbabura</h3>
+          <p></b>Se cuenta que cuando Taita Imbabura era joven, empezó a salir del Imbabura (del cerro, pues este cerro es su morada) y caminaba por las noches, solo, pensando que las demás personas le iban a conocer, a ver y a criticar el por qué el Taita Imbabura tiene que salir del cerro. Como a los jóvenes que empiezan a salir de sus casas y a recorrer el vecindario y otros lugares, le decían puriqinchu ("andariego"). Caminaba, caminaba por las noches... y de pronto se encontró con la Mama Cotacachi. Caminaban juntos, pero que no podía declararse Manuel Imbabura, no podía declarar su amorío a María Cotacachi. Cuando de repente se declaró diciendo que la amaba, que la quería, y la Mama Cotacachi respondió: "Yo también desde muchos años que te conocí he estado enamorada. Pues ahora, entonces, vamos a ser enamorados". Y transcurrió el tiempo. Una vez que transcurrió el tiempo, obtuvieron un hijo. Un hijo que está a la derecha del Cotacachi, que se llamó el Yanaurcu y que está unido al cerro Cotacachi.
+Entonces de este amorío entre Manuel Imbabura, un hombre grande, con sombrero grande, cabeza blanca y viejo; igualmente la Mama Cotacachi, procrearon un hijo que es el cerro Yanaurcu.</p>
+          <p class="leyenda-nota">Este relato forma parte de la tradición oral e histórica de la zona. Las versiones y detalles pueden variar según la fuente.</p>
+        
+    </section>
+     </section>
+    <section class="leyendas seccion" id="leyendas">
+      <div class="titulo-seccion">
+        <div><p class="sobretitulo">RELATOS QUE VIVEN EN LA MEMORIA</p><h2>Leyendas y <span>misterios</span></h2></div>
+        <p>Detrás de cada lugar puede existir una historia que merece ser contada.</p>
+      </div>
+      <article class="leyenda-principal">
+        <div class="leyenda-foto"><img src="img/brujas.jpg" alt="Lago andino entre montañas"></div>
+        <div class="leyenda-contenido"><span class="leyenda-tag">LEYENDA · IBARRA</span><h3>Las brujas blancas de Ibarra</h3>
+          <p></b>A decir de los pobladores locales, las brujas blancas de Ibarra, eran unos seres voladores, con forma de mujeres pero con trajes muy largos y espesos, solían gritar, reir, sollozar en las madrugadas asustando a la gente. Algunos incrédulos se burlaban de estas brujas y terminaban convertidos en mulas o gallos.
+
+Cuenta una leyenda muy antigua que en el norte del país, en la provincia de Imbabura, vivían tres hermanas brujas; pero ellas eran bastante atractivas y vestían de blanco, a diferencia de las horribles brujas. Viajaban de un lado a otro, llevando noticias o practicaban extraños rituales.
+
+La población estaba acostumbrada a verlas por las noches en el cielo de Ibarra, pero las más jovenes iban haciendo trucos para molestarlos. Muchos hombres al verlas se acostaban en el piso en forma de cruz y las brujas caían, hecho que molestaba a las brujas. Resultado de su enojo, éstas los convertían en gallos, burros o cerdos negros y peludos, pero el hechizo duraba pocos dias.
+
+Algunos usaban estos hechizos como pretexto para desaparecer de sus casas y quedarse bebiendo con sus amigos. Ahora con suerte, si miramos al cielo en una noche de luna es posible ver una bruja regresar del sur y pasar por el pequeño Ceibo del parque Pedro Moncayo.
+
+.</p>
+          <p class="leyenda-nota">Este relato forma parte de la tradición oral e histórica de la zona. Las versiones y detalles pueden variar según la fuente.</p>
+        </div>
+      </article>
+      <div class="agregar-leyendas"><div><span class="sobretitulo">ESPACIO PARA TUS INVESTIGACIONES</span><h3>¡Aquí comienzan más historias!</h3><p>Agrega nuevas leyendas de cada cantón: el origen de un nombre, relatos de lagunas, montañas, personajes y tradiciones transmitidas por sus habitantes.</p></div><div class="tarjeta-vacia"><span>✧</span><b>Próxima leyenda</b><small>Escribe aquí el título y el cantón</small></div><div class="tarjeta-vacia"><span>✧</span><b>Próxima leyenda</b><small>Escribe aquí el título y el cantón</small></div></div>
+    </section>
+
+    <section class="llamado">
+      <p class="sobretitulo">TU PRÓXIMA HISTORIA TE ESPERA</p><h2>Imbabura no solo se conoce.<br><i>Se siente, se vive y se recuerda.</i></h2><a class="boton boton-oscuro" href="#inicio">Volver al inicio ↑</a>
+    </section>
+  </main>
+
+  <footer><a class="marca" href="#inicio">✿ Imbabura <em>Mágica</em></a><p>Un recorrido por la naturaleza, cultura y tradiciones de Imbabura, Ecuador.</p><small>Proyecto turístico educativo · Fotografías ilustrativas · Información de referencia</small></footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
